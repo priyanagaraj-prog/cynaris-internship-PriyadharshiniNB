@@ -1,5 +1,8 @@
+.venv/
 venv/
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
 .vscode/
+W1D3-Data-Cleaning/.venv/
+W1D3-Data-Cleaning/W1D3-Data-Cleaning/
