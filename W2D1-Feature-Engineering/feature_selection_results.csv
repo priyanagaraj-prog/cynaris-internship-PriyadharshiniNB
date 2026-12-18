@@ -1,0 +1,14 @@
+Feature,Score,Selected
+Study_Hours,185.42264364239966,True
+Previous_Score,53.35591686254121,True
+Attendance,16.37488573846549,True
+Sleep_Hours,11.076073668818632,True
+Parental_Education_PhD,2.3722888204761863,True
+Study_Mode_Online,2.371934811148966,False
+Gender_Male,1.9604212870844206,False
+Gender_Female,1.960421287084332,False
+Study_Mode_Hybrid,1.1904202761237206,False
+Parental_Education_Bachelor,1.128722118569858,False
+Study_Mode_Offline,0.24029924124441004,False
+Parental_Education_Master,0.18452955873065743,False
+Parental_Education_School,3.420848677800247e-05,False
