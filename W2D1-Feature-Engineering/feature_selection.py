@@ -41,6 +41,10 @@ feature_scores = feature_scores.sort_values(
 )
 
 top_features = feature_scores.head(5)
+top_features.to_csv(
+    "top_5_selected_features.csv",
+    index=False
+)
 
 print("Top 5 selected features:")
 print(top_features.to_string(index=False))
