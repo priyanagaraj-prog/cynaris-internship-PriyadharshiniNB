@@ -1,0 +1,17 @@
+
+ENCODING COMPARISON
+
+1. LabelEncoder:
+   Converts labels into integer values.
+   Useful for target labels and demonstrations.
+   Caution: may imply an artificial order when used on nominal features.
+
+2. OneHotEncoder:
+   Creates separate binary columns for each category.
+   Best for nominal categories without natural order.
+   Trade-off: increases dimensionality.
+
+3. OrdinalEncoder:
+   Assigns integers based on a specified order.
+   Best for genuinely ordered categories such as education levels.
+   Trade-off: assumes an ordered relationship.

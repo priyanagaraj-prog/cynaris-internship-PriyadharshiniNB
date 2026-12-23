@@ -1,0 +1,17 @@
+
+SCALING COMPARISON
+
+StandardScaler:
+Transforms data to approximately zero mean and unit variance.
+Useful for normally distributed features.
+Sensitive to outliers.
+
+MinMaxScaler:
+Transforms values into the [0, 1] range.
+Useful when a bounded range is required.
+Sensitive to outliers.
+
+RobustScaler:
+Uses the median and interquartile range.
+Useful for data containing outliers.
+Less affected by extreme values.

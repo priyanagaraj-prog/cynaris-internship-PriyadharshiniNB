@@ -1,0 +1,12 @@
+W2D2 FEATURE SCALING & SELECTION
+================================
+
+Dataset shape: (200, 6)
+Training samples: 160
+Testing samples: 40
+Remaining missing values in source: 73
+Selected features: ['numeric__income', 'numeric__score', 'categorical__category_A', 'categorical__category_B', 'categorical__category_C']
+Categorical encoding: Completed
+Feature scaling: Completed
+Feature selection: Completed
+Train/test leakage prevention: Implemented

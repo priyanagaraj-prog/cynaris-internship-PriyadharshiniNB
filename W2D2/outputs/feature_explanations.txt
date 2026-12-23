@@ -1,0 +1,12 @@
+TOP 5 FEATURE EXPLANATIONS
+
+numeric__income: Represents financial capacity and income-related patterns. This is an association, not proof of causation.
+
+numeric__score: Represents an important numerical performance indicator. This is an association, not proof of causation.
+
+categorical__category_A: Captures membership in category A. This is an association, not proof of causation.
+
+categorical__category_B: Captures membership in category B. This is an association, not proof of causation.
+
+categorical__category_C: Captures membership in category C. This is an association, not proof of causation.
+
